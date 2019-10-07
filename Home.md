@@ -41,4 +41,6 @@ The default is the plane xz, but other planes can be selected.
 ## Detecting landmark pairs
 If you do not know the landmark-pairing in a symmetric object, you can use the function _detect.symmetry_
 
-detect.symmetry(A, sym.plane = "xz", non.sym = NULL, plot = TRUE)
+`detect.symmetry(A, sym.plane = "xz", non.sym = NULL, plot = TRUE)`
+
+### If you have any questions, please send me an email (marta.vidalga@gmail.com)
