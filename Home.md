@@ -31,6 +31,14 @@ If you already selected your pairs manually you can check whether this is right.
 
 `plot.sym(A, sym.pairs)`
 
+![Fig.1](https://github.com/marta-vidalgarcia/symmetry/blob/master/plot.symmetry.png)
+
+The default is the plane xz, but other planes can be selected.
+
+`plot.sym(A, sym.pairs, sym.plane = "xy")`
 
 
-![Fig.1](https://github.com/marta-vidalgarcia/ShapeRotator/blob/master/Fig.1.png)
+## Detecting landmark pairs
+If you do not know the landmark-pairing in a symmetric object, you can use the function _detect.symmetry_
+
+detect.symmetry(A, sym.plane = "xz", non.sym = NULL, plot = TRUE)
