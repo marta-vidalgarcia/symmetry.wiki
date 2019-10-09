@@ -2,9 +2,11 @@ Welcome to the symmetry wiki!
 
 ## To install the symmetry R-tool from Github using devtools:
 `install.packages("devtools")`
+
 `library(devtools)`
 
 `install_github("marta-vidalgarcia/symmetry")`
+
 `library(symmetry)`
 
 ***
