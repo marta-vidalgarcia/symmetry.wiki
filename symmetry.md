@@ -13,12 +13,15 @@ Welcome to the symmetry wiki!
 
 ## Importing a dataset (optional)
 First import the a datasets to using the R package _geomorph_
+
 `library(geomorph)`
 
 For example:
 
 `data <- readland.tps("data.tps", specID = "ID", readcurves = F)`
+
 `A <- arrayspecs(data, landmark.number, 3)`
+
 For information on how to import 3D GM datasets, please see Adams et al. (2017) and the associated help files in _geomorph_. 
 
 ***
